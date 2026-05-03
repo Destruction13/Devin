@@ -1,0 +1,8 @@
+{
+  "remote_host": "",
+  "remote_user": "",
+  "remote_password": "",
+  "remote_dir": "/root/.config/devin",
+  "omniroute_url": "http://127.0.0.1:32028/dashboard/providers/devin",
+  "project_dir": "C:/path/to/your/project"
+}
